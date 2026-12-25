@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola, soy Daniel Rodriguez
 
-<!--
-**danir28/danir28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de segundo año de la Tecnicatura Superior en Desarrollo de Software (ICES). Sunchales, Santa Fe, Argentina.
 
-Here are some ideas to get you started:
+## Programado por mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Gestor de tareas](https://github.com/danir28/gestor-tareas-json)
+Aplicación de consola con filtros, orden por prioridad, guardado en JSON y tests con pytest.
+**Python · pytest**
+
+## Hecho con asistencia de IA
+
+### [Los Hermanos](https://github.com/danir28/Los-Hermanos): pedidos para una rotisería
+Carta digital, pedidos para retirar y paneles para recepción, cocina y administración. El código lo generó Claude. [Ver el sitio](https://los-hermanos77.netlify.app)
+**TypeScript · React · Express · Prisma · PostgreSQL**
+
+### [Gestión de gimnasio](https://github.com/danir28/TP_Gimnasio_PonceRodriguez): aplicación de escritorio
+Trabajo final de Programación, hecho con Tomás Ponce. Las pantallas de Windows Forms se generaron con Claude.
+**C# · Windows Forms · Entity Framework Core**
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/daniel-rodriguez77)
